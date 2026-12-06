@@ -4,6 +4,5 @@ def test_normal_list():
 def test_single_grade():
  assert average([75]) == 75
 def test_empty_list():
- 
  # Rule for this lab: an empty list returns 0
  assert average([]) == 0
