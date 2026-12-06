@@ -6,3 +6,5 @@ def test_single_grade():
 def test_empty_list():
  # Rule for this lab: an empty list returns 0
  assert average([]) == 0
+ def test_negative_grades():
+    assert average([-80, -90, -100]) == -90
